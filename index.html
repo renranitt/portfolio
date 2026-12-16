@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REN Ranit | Web &amp; Mobile Developer</title>
+  <meta name="description" content="Portfolio of REN Ranit, a web developer and mobile development intern at OPS Solutions. Explore web projects, skills, and internship experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <div class="logo">Portfolio</div>
+    <ul class="nav-links">
+      <li><a class="active" href="#home">Home</a></li>
+      <li><a href="#about">About me</a></li>
+      <li><a href="#projects">Projects &amp; Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#details">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>REN Ranit</h1>
+        <h2><span id="typingText"></span></h2>
+        <p>
+          Passionate about building responsive websites and mobile applications. I enjoy exploring new technologies, solving problems, and creating digital experiences that make everyday tasks easier.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#contact">Hire Me</a>
+          <a class="btn btn-secondary" href="#projects">View Projects &amp; Experience</a>
+        </div>
+        <div class="hero-social-links">
+          <a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noreferrer">
+            <img class="social-icon" src="https://upload.wikimedia.org/wikipedia/commons/b/b9/2023_Facebook_icon.svg" alt="" width="40" height="40">
+            <span>Facebook</span>
+          </a>
+          <a class="social-link" href="https://t.me/" target="_blank" rel="noreferrer">
+            <img class="social-icon" src="https://telegram.org/img/t_logo.svg" alt="" width="40" height="40">
+            <span>Telegram</span>
+          </a>
+          <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            <img class="social-icon" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="" width="40" height="40">
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card profile-card">
+          <img src="Picture/profesional_copy.jpg" alt="Ranit profile" />
+        </div>
+      </div>
+    </section>
+
+    <!-- about me  -->
+    <section id="about" class="section about-section">
+      <div class="section-header">
+        <span>About me</span>
+        <h2>I build web and mobile apps that are easy to use and backed by reliable APIs.</h2>
+      </div>
+      <div class="about-grid about-grid--cards">
+        <div class="about-image">
+          <div class="image-card">
+            <div class="profile-frame">
+              <img src="Picture/me.jpg" alt="Ranit profile" />
+            </div>
+          </div>
+        </div>
+        <div class="about-info">
+          <div class="info-card">
+            <h3>Education</h3>
+            <p>I'm a second-year Web Development student at Passerelles Numériques Cambodia.</p>
+          </div>
+          <div class="info-card">
+            <h3>What I Work With</h3>
+            <p>I enjoy working on both the frontend and backend. My web projects have given me experience with PHP, Laravel, and MySQL, and I’m expanding into mobile development with React and Expo.</p>
+          </div>
+          <div class="info-card">
+            <h3>My Vision</h3>
+            <p>My goal is to grow as a developer who can build a complete product, from the web or mobile interface to the APIs and database behind it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- project -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <h2 id="projects-heading">Projects &amp; Experience</h2>
+      </div>
+      <div class="project-filters" role="group" aria-label="Filter projects and experience">
+        <button class="project-filter" type="button" data-project-filter="all" aria-pressed="true" aria-controls="project-grid">All</button>
+        <button class="project-filter" type="button" data-project-filter="academic" aria-pressed="false" aria-controls="project-grid">Academic Projects</button>
+        <button class="project-filter" type="button" data-project-filter="professional" aria-pressed="false" aria-controls="project-grid">Professional Experience</button>
+        <button class="project-filter" type="button" data-project-filter="personal" aria-pressed="false" aria-controls="project-grid">Personal Projects</button>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card internship-card" data-project-category="professional">
+          <span class="project-category">Professional Experience</span>
+          <div class="internship-visual">
+            <img src="./Picture/ops-solutions.png" alt="OPS Solutions logo" />
+          </div>
+          <div class="internship-summary">
+            <h3>OPS Solutions – Mobile Development Intern</h3>
+            <p class="internship-period"><time datetime="2026-08-03">03 August 2026</time> – <time datetime="2027-02-03">03 February 2027</time></p>
+            <p>A six-month internship focused on mobile application development.</p>
+            <button class="btn btn-tertiary internship-open" type="button" aria-haspopup="dialog" aria-controls="internship-details">View internship details</button>
+          </div>
+        </article>
+        <article class="project-card internship-card" data-project-category="professional">
+          <span class="project-category">Professional Experience</span>
+          <div class="internship-visual">
+            <img src="./Picture/ops-solutions.png" alt="" />
+          </div>
+          <div class="internship-summary">
+            <h3>HR System (for Mobile Application)</h3>
+            <p>OPS Solutions · Mobile Development Intern</p>
+            <p class="internship-period"><time datetime="2026-08">August</time> – <time datetime="2026-09">September 2026</time></p>
+            <p>A mobile app designed to give employees access to HR services and information.</p>
+            <p>React Native · Node.js · Supabase</p>
+            <button class="btn btn-tertiary internship-open" type="button" aria-haspopup="dialog" aria-controls="hr-system-details">View HR project details</button>
+          </div>
+        </article>
+        <article class="project-card internship-card" data-project-category="professional">
+          <span class="project-category">Professional Experience</span>
+          <div class="internship-visual">
+            <img src="./Picture/ops-solutions.png" alt="" />
+          </div>
+          <div class="internship-summary">
+            <h3>POS System – Mini Mart</h3>
+            <p>OPS Solutions · Mobile Development Intern</p>
+            <p class="internship-period"><time datetime="2026-08">August</time> – <time datetime="2026-09">September 2026</time></p>
+            <p>A point-of-sale system designed to help a mini mart manage sales transactions and daily store activities.</p>
+            <p>React Native · Node.js · Supabase</p>
+            <button class="btn btn-tertiary internship-open" type="button" aria-haspopup="dialog" aria-controls="pos-system-details">View POS project details</button>
+          </div>
+        </article>
+        <article class="project-card internship-card" data-project-category="professional">
+          <span class="project-category">Professional Experience</span>
+          <div class="internship-visual">
+            <img src="./Picture/ops-solutions.png" alt="" />
+          </div>
+          <div class="internship-summary">
+            <h3>Stock Management System</h3>
+            <p>OPS Solutions · Software Development Intern</p>
+            <p>Web Application · Existing System Improvement</p>
+            <p>An existing web application that helps businesses manage product information and inventory operations.</p>
+            <button class="btn btn-tertiary internship-open" type="button" aria-haspopup="dialog" aria-controls="stock-management-details">View stock management project details</button>
+          </div>
+        </article>
+        <article class="project-card internship-card" data-project-category="professional">
+          <span class="project-category">Professional Experience</span>
+          <div class="internship-visual">
+            <img class="internship-screenshot" src="./Picture/ballangk-mall.png" alt="Ballangk Mall product management dashboard" width="1919" height="913" />
+          </div>
+          <div class="internship-summary">
+            <h3>Ballangk Mall</h3>
+            <p>OPS Solutions · E-commerce Platform Support</p>
+            <p>During my internship, I helped maintain product listings and promotions on the e-commerce platform.</p>
+            <button class="btn btn-tertiary internship-open" type="button" aria-haspopup="dialog" aria-controls="ballangk-mall-details">View Ballangk Mall details</button>
+          </div>
+        </article>
+        <article class="project-card" data-project-category="academic">
+          <span class="project-category">Academic Project</span>
+          <a class="project-image-link" href="./Picture/achar.png" target="_blank" rel="noreferrer">
+            <img src="./Picture/achar.png" alt="Visult Company project" />
+          </a>
+          <div class="project-overlay">
+            <h3>Visult Company 1</h3>
+            <p>A complete event booking web app with responsive design and easy navigation.</p>
+            <div class="project-links">
+              <a href="https://github.com/Jame2026/Achar-Event-Booking.git" target="_blank" rel="noreferrer" class="btn btn-tertiary"><i class="fab fa-github"></i> GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-project-category="personal">
+          <span class="project-category">Personal Project</span>
+          <a class="project-image-link" href="./Picture/ecommerce.png" target="_blank" rel="noreferrer">
+            <img src="./Picture/ecommerce.png" alt="Ecommerce project" />
+          </a>
+          <div class="project-overlay">
+            <h3>E-commerce Website</h3>
+            <p>Online store interface built for beverage products with clean layout and product showcase.</p>
+            <div class="project-links">
+              <a href="https://drinks-website-olive.vercel.app/" target="_blank" rel="noreferrer" class="btn btn-tertiary"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-project-category="academic">
+          <span class="project-category">Academic Project</span>
+          <a class="project-image-link" href="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=80" target="_blank" rel="noreferrer">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80" alt="Algorithm project" />
+          </a>
+          <div class="project-overlay">
+            <h3>Algorithm Project</h3>
+            <p>A practical leave management repository built with problem-solving and clean architecture.</p>
+            <div class="project-links">
+              <a href="https://github.com/Ranit170805/Leave_Management_System_By_Ranit.git" target="_blank" rel="noreferrer" class="btn btn-tertiary"><i class="fab fa-github"></i> GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-project-category="personal">
+          <span class="project-category">Personal Project</span>
+          <a class="project-image-link" href="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80" target="_blank" rel="noreferrer">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Web design" />
+          </a>
+          <div class="project-overlay">
+            <h3>Web Design</h3>
+            <p>Responsive web design examples with clean product pages and interactive components.</p>
+            <div class="project-links">
+              <a href="https://cloth-store-zeta-flax.vercel.app/" target="_blank" rel="noreferrer" class="btn btn-tertiary"><i class="fas fa-paint-brush"></i> Visit Design</a>
+              <a href="https://drinks-website-olive.vercel.app/" target="_blank" rel="noreferrer" class="btn btn-tertiary"><i class="fas fa-shopping-cart"></i> Visit Store</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-project-category="personal">
+          <span class="project-category">Personal Project</span>
+          <a class="project-image-link" href="./Picture/figma.png" target="_blank" rel="noreferrer">
+            <img src="./Picture/figma.png" alt="Figma design" />
+          </a>
+          <div class="project-overlay">
+            <h3>Figma Design</h3>
+            <p>UI/UX prototype created in Figma for modern web applications and user journeys.</p>
+            <div class="project-links">
+              <a href="https://www.figma.com/design/weTgDWDJUDiN1AOrUdt8FZ/Untitled?node-id=39-34&p=f&t=vc3xOlIawkLIRtWS-0" target="_blank" rel="noreferrer" class="btn btn-tertiary"><i class="fab fa-figma"></i> View Figma</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-project-category="personal">
+          <span class="project-category">Personal Project</span>
+          <a class="project-image-link" href="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80" target="_blank" rel="noreferrer">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Note taker project" />
+          </a>
+          <div class="project-overlay">
+            <h3>JavaScript Project</h3>
+            <p>Note-taking web app built to capture tasks and manage quick notes with a clean interface.</p>
+            <div class="project-links">
+              <a href="https://note-taker-c3.vercel.app/" target="_blank" rel="noreferrer" class="btn btn-tertiary"><i class="fas fa-sticky-note"></i> Visit App</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <dialog class="internship-dialog" id="internship-details" aria-labelledby="internship-title">
+        <button class="internship-close" type="button" aria-label="Close internship details" autofocus>&times;</button>
+        <p class="internship-dialog-category">Professional Experience</p>
+        <h3 id="internship-title">OPS Solutions – Mobile Development Intern</h3>
+        <p class="internship-period"><time datetime="2026-08-03">03 August 2026</time> – <time datetime="2027-02-03">03 February 2027</time></p>
+        <h4>Role and responsibilities</h4>
+        <p>The internship focuses on mobile application development at OPS Solutions, a Cambodian software and digital commerce company.</p>
+      </dialog>
+      <dialog class="internship-dialog" id="hr-system-details" aria-labelledby="hr-system-title">
+        <button class="internship-close" type="button" aria-label="Close HR project details" autofocus>&times;</button>
+        <p class="internship-dialog-category">Professional Experience</p>
+        <h3 id="hr-system-title">HR System (for Mobile Application)</h3>
+        <p>OPS Solutions · Mobile Development Intern</p>
+        <p class="internship-period"><time datetime="2026-08">August</time> – <time datetime="2026-09">September 2026</time></p>
+        <h4>Project overview</h4>
+        <p>The HR mobile application was designed to help employees access HR services and information from their phones.</p>
+        <h4>Responsibilities</h4>
+        <p>Frontend and backend development as part of the initial development team.</p>
+        <h4>Contributions</h4>
+        <ul>
+          <li>Helped develop the mobile app’s interfaces and functionality.</li>
+          <li>Contributed to backend development and API integration.</li>
+          <li>Used Supabase for backend and database tasks.</li>
+          <li>Worked on the project for about one month during initial development before handing it over to another team for continued development.</li>
+        </ul>
+        <h4>Technologies</h4>
+        <p>React Native · Node.js · Supabase</p>
+      </dialog>
+      <dialog class="internship-dialog" id="pos-system-details" aria-labelledby="pos-system-title">
+        <button class="internship-close" type="button" aria-label="Close POS project details" autofocus>&times;</button>
+        <p class="internship-dialog-category">Professional Experience</p>
+        <h3 id="pos-system-title">POS System – Mini Mart</h3>
+        <p>OPS Solutions · Mobile Development Intern</p>
+        <p class="internship-period"><time datetime="2026-08">August</time> – <time datetime="2026-09">September 2026</time></p>
+        <h4>Project overview</h4>
+        <p>The point-of-sale system was designed for mini mart operations, including sales transactions and daily store activities.</p>
+        <h4>Responsibilities</h4>
+        <p>Frontend and backend development during the project's initial development phase.</p>
+        <h4>Contributions</h4>
+        <ul>
+          <li>Helped develop the POS application's interfaces and functionality.</li>
+          <li>Contributed to backend development and API integration.</li>
+          <li>Used Supabase for backend and database tasks.</li>
+          <li>Worked on the project for about one month during initial development before handing it over to another team for continued development.</li>
+        </ul>
+        <h4>Technologies</h4>
+        <p>React Native · Node.js · Supabase</p>
+      </dialog>
+      <dialog class="internship-dialog" id="stock-management-details" aria-labelledby="stock-management-title">
+        <button class="internship-close" type="button" aria-label="Close stock management project details" autofocus>&times;</button>
+        <p class="internship-dialog-category">Professional Experience</p>
+        <h3 id="stock-management-title">Stock Management System</h3>
+        <p>OPS Solutions · Software Development Intern</p>
+        <p class="internship-period">During my internship at OPS Solutions</p>
+        <h4>Project Overview</h4>
+        <p>An existing web application for managing product information and inventory.</p>
+        <h4>Project Purpose</h4>
+        <p>Help businesses keep product information up to date and manage day-to-day inventory operations efficiently.</p>
+        <h4>My Role</h4>
+        <p>As a Software Development Intern, I contributed to improvements in the existing system.</p>
+        <h4>My Contributions</h4>
+        <ul>
+          <li>Improved existing features based on assigned requirements.</li>
+          <li>Helped enhance the functionality and usability of the stock management application.</li>
+        </ul>
+        <h4>Technologies Used</h4>
+        <p>To be confirmed.</p>
+        <h4>Learning Outcomes</h4>
+        <p>Gained experience using assigned requirements to improve existing features and considering how those changes affect usability.</p>
+      </dialog>
+      <dialog class="internship-dialog" id="ballangk-mall-details" aria-labelledby="ballangk-mall-title">
+        <button class="internship-close" type="button" aria-label="Close Ballangk Mall details" autofocus>&times;</button>
+        <p class="internship-dialog-category">Professional Experience</p>
+        <h3 id="ballangk-mall-title">Ballangk Mall</h3>
+        <p>OPS Solutions · E-commerce Platform Support</p>
+        <h4>Project Overview</h4>
+        <p>Ballangk Mall is an e-commerce platform. During my internship at OPS Solutions, I helped keep its product listings and promotions up to date.</p>
+        <h4>My Responsibilities</h4>
+        <ul>
+          <li>Uploaded and updated product information.</li>
+          <li>Uploaded product images.</li>
+          <li>Updated promotions on the platform.</li>
+        </ul>
+      </dialog>
+    </section>
+
+
+    <!-- skills  -->
+    <section id="skills" class="section skills-section">
+      <div class="section-header">
+        <span>Skills</span>
+        <h2>Detailed soft skills, technical skills, and tools I use regularly.</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="tech-card">
+          <div class="tech-card-header">
+            <!-- <span>Front-End</span> -->
+            <h3>FrontEnd</h3>
+          </div>
+          <ul class="tech-list">
+            <li><span class="tech-icon tech-icon--html"><img src="./Picture/languages/html.png" alt="HTML logo"></span>HTML</li>
+            <li><span class="tech-icon tech-icon--css"><img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS logo"></span>CSS</li>
+            <li><span class="tech-icon tech-icon--js"><img src="https://static.vecteezy.com/system/resources/thumbnails/027/127/463/small_2x/javascript-logo-javascript-icon-transparent-free-png.png" alt="JavaScript logo"></span>JavaScript</li>
+            <li><span class="tech-icon tech-icon--vue"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/vue-js-icon.png" alt="Vue.js logo"></span>Vue.js</li>
+            <li><span class="tech-icon tech-icon--inset"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/react/react-original.svg" alt=""></span>React</li>
+            <li><span class="tech-icon tech-icon--inset"><img src="https://cdn.simpleicons.org/expo/000020" alt=""></span>Expo</li>
+            <li><span class="tech-icon tech-icon--bootstrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxUqrDjcsIvW63BHgQpfAOQLwzsYjAmgFF5A&s" alt="Bootstrap logo"></span>Bootstrap</li>
+            <li><span class="tech-icon tech-icon--tailwind"><img src="https://icons.veryicon.com/png/o/business/vscode-program-item-icon/tailwindcss.png" alt="Tailwind CSS logo"></span>Tailwind CSS</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-card-header">
+            <!-- <span>Back-End</span> -->
+            <h3>BackEnd</h3>
+          </div>
+          <ul class="tech-list">
+            <li><span class="tech-icon tech-icon--php"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/3840px-PHP-logo.svg.png" alt="PHP logo"></span>PHP</li>
+            <li><span class="tech-icon tech-icon--node"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/960px-Node.js_logo.svg.png?_=20170401104355" alt="Node.js logo"></span>Node.js</li>
+            <li><span class="tech-icon tech-icon--express"><img src="https://ih1.redbubble.net/image.438908244.6144/bg,f8f8f8-flat,750x,075,f-pad,750x1000,f8f8f8.u2.jpg" alt="Express logo"></span>Express</li>
+            <li><span class="tech-icon tech-icon--laravel"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Laravel.svg/250px-Laravel.svg.png" alt="Laravel logo"></span>Laravel</li>
+            <li><span class="tech-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>REST API</li>
+            <li><span class="tech-icon tech-icon--oop"><img src="https://cdn-icons-png.flaticon.com/512/5815/5815526.png" alt="OOP logo"></span>OOP</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-card-header">
+            <h3>Database</h3>
+          </div>
+          <ul class="tech-list">
+            <li><span class="tech-icon tech-icon--mysql"><img src="https://cdn.freebiesupply.com/logos/large/2x/mysql-5-logo-png-transparent.png" alt=""></span>MySQL</li>
+            <li><span class="tech-icon tech-icon--inset"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/supabase/supabase-original.svg" alt=""></span>Supabase</li>
+            <li><span class="tech-icon tech-icon--inset"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/postgresql/postgresql-original.svg" alt=""></span>PostgreSQL</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-card-header">
+            <!-- <span>Tools</span> -->
+            <h3>Workflow Support &amp; Tools</h3>
+          </div>
+          <ul class="tech-list">
+            <li><span class="tech-icon tech-icon--github"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub logo"></span>GitHub</li>
+            <li><span class="tech-icon tech-icon--jira"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jira_Logo.svg/3840px-Jira_Logo.svg.png" alt="Jira logo"></span>Jira</li>
+            <li><span class="tech-icon tech-icon--postman"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/postman-icon.png" alt="Postman logo"></span>Postman</li>
+            <li><span class="tech-icon tech-icon--vercel"><img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/5/vercel-6xfdjwqdd2dnfsr90c0pjq.png/vercel-ltjv9ugkhzcj1yk16y59an.png?_a=DATAiZAAZAA0" alt="Vercel logo"></span>Vercel</li>
+            <li><span class="tech-icon tech-icon--docker"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3xpkFPJLkVE2ZS4sg3VNKDR3qyiPWkiH2PuoVyIBK4Pd_FJjXmgmikUc5&s=10" alt="Docker logo"></span>Docker</li>
+            <li><span class="tech-icon tech-icon--wp"><img src="https://cdn-icons-png.flaticon.com/512/174/174881.png" alt="WordPress logo"></span>WordPress</li>
+            <li><span class="tech-icon tech-icon--inset"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/androidstudio/androidstudio-original.svg" alt=""></span>Android Studio</li>
+            <li><span class="tech-icon tech-icon--inset"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt=""></span>AWS</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="details" class="section details-section">
+      <div class="section-header">
+        <span>Experience</span>
+        <h2>Education, workshops, and achievements that support my development journey.</h2>
+      </div>
+      <div class="experience-section">
+        <div class="experience-block education-block">
+          <div class="subsection-header">
+            <h3 id="education-heading">Education</h3>
+            <p>My formal studies and training that shaped my skills and career path.</p>
+          </div>
+          <div class="education-list" role="region" aria-labelledby="education-heading" tabindex="0">
+            <a class="timeline-card" href="https://www.passerellesnumeriques.org/what-we-do/cambodia/" target="_blank" rel="noreferrer">
+              <span class="timeline-photo-frame">
+                <img class="timeline-photo" src="./Picture/pnc.jpg" alt="" loading="lazy">
+              </span>
+              <span class="timeline-year">2025 - Present</span>
+              <h4>Associate Degree</h4>
+              <p>Studying Web Development at Passerelles Numériques Cambodia (PNC).</p>
+            </a>
+            <a class="timeline-card" href="https://www.facebook.com/KDHSchool/?locale=km_KH" target="_blank" rel="noreferrer">
+              <span class="timeline-photo-frame">
+                <img class="timeline-photo" src="./Picture/kandieng.png" alt="" loading="lazy">
+              </span>
+              <span class="timeline-year">2019 - 2024</span>
+              <h4>High School (Grades 7–12)</h4>  
+              <p>Studied at Hun Sen Kandieng High School (Bac II).</p>
+            </a>
+            <a class="timeline-card" href="https://www.facebook.com/p/%E1%9E%9F%E1%9E%B6%E1%9E%9B%E1%9E%B6%E1%9E%94%E1%9E%8B%E1%9E%98%E1%9E%9F%E1%9E%B7%E1%9E%80%E1%9F%92%E1%9E%9F%E1%9E%B6%E1%9E%80%E1%9F%82%E1%9E%9C%E1%9E%9C%E1%9E%B7%E1%9E%87%E1%9F%90%E1%9E%99-61561063526561/" target="_blank" rel="noreferrer">
+              <span class="timeline-photo-frame">
+                <img class="timeline-photo" src="./Picture/keo-chey.png" alt="" loading="lazy">
+              </span>
+              <span class="timeline-year">2016 - 2019</span>
+              <h4>Primary School (Grades 5–6)</h4>
+              <p>Studied at Keo Chey Primary School.</p>
+            </a>
+            <a class="timeline-card" href="https://www.facebook.com/p/%E1%9E%9F%E1%9E%B6%E1%9E%9B%E1%9E%B6%E1%9E%94%E1%9E%8B%E1%9E%98%E1%9E%9F%E1%9E%B7%E1%9E%80%E1%9F%92%E1%9E%9F%E1%9E%B6%E1%9E%96%E1%9F%92%E1%9E%9A%E1%9F%87%E1%9E%92%E1%9E%B6%E1%9E%8F%E1%9E%BB-100078852212081/" target="_blank" rel="noreferrer">
+              <span class="timeline-photo-frame">
+                <img class="timeline-photo" src="./Picture/preah-theat.png" alt="" loading="lazy">
+              </span>
+              <span class="timeline-year">2013 - 2016</span>
+              <h4>Primary School (Grades 1–4)</h4>
+              <p>Studied at Preah Theat Primary School.</p>
+            </a>
+          </div>
+        </div>
+
+        <!-- what i have done: Polaroid Gallery -->
+        <div class="polaroid-section">
+          <div class="polaroid-header">
+            <div class="polaroid-header-icon">
+              <i class="fas fa-camera"></i>
+            </div>
+            <div class="subsection-header">
+              <h3>What I Have Done In School</h3>
+              <p>Activities and projects that helped me grow my skills in communication, teamwork, and technology.</p>
+            </div>
+            <div class="polaroid-film-strip">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="polaroid-gallery">
+
+            <!-- Polaroid 1: Debate -->
+            <article class="polaroid-card"
+              data-title="Debate"
+              data-date="March 2025"
+              data-description="Participated in debate activities to strengthen communication and critical thinking skills while arguing structured topics with peers."
+              data-skills="Critical Thinking, Public Speaking, Logic & Reasoning, Active Listening"
+              data-achievements="Earned recognition for structured argumentation and rebuttal techniques."
+              data-image="Picture/debate-me.jpg"
+              data-image-alt="Debate activity photo">
+              <div class="polaroid-frame">
+                <div class="polaroid-pin"></div>
+                <div class="polaroid-photo">
+                  <img src="Picture/debate-team.png" alt="Debate" loading="lazy" />
+                  <span class="polaroid-datestamp">MAR 2025</span>
+                </div>
+                <div class="polaroid-washi"></div>
+                <div class="polaroid-caption">
+                  <span class="polaroid-title">Debate</span>
+                  <span class="polaroid-desc">Sharpening minds through structured argument</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Polaroid 2: Public Speaking -->
+            <article class="polaroid-card"
+              data-title="Public Speaking"
+              data-date="January 2025"
+              data-description="Presented ideas and projects clearly while building confidence on stage. Learned how to engage audiences and deliver impactful messages."
+              data-skills="Stage Presence, Storytelling, Body Language, Slide Design"
+              data-achievements="Successfully presented multiple tech topics in front of 50+ audiences."
+              data-image="Picture/public-speaking.png"
+              data-image-alt="Public speaking event photo">
+              <div class="polaroid-frame">
+                <div class="polaroid-pin"></div>
+                <div class="polaroid-photo">
+                  <img src="Picture/public-speaking.png" alt="Public speaking" loading="lazy" />
+                  <span class="polaroid-datestamp">JAN 2025</span>
+                </div>
+                <div class="polaroid-caption">
+                  <span class="polaroid-title">Public Speaking</span>
+                  <span class="polaroid-desc">Finding my voice on stage</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Polaroid 3: School Project -->
+            <article class="polaroid-card"
+              data-title="School Project"
+              data-date="December 2024"
+              data-description="Delivered a professional project with teamwork, planning, and meaningful results. Collaborated closely with teammates to meet deadlines and exceed expectations."
+              data-skills="Team Collaboration, Project Planning, Time Management, Technical Documentation"
+              data-achievements="Awarded top marks for presentation quality and functional delivery."
+              data-image="Picture/pl.png"
+              data-image-alt="School project showcase">
+              <div class="polaroid-frame">
+                <div class="polaroid-pin"></div>
+                <div class="polaroid-photo">
+                  <img src="Picture/pl.png" alt="School project" loading="lazy" />
+                  <span class="polaroid-datestamp">DEC 2024</span>
+                </div>
+                <div class="polaroid-washi polaroid-washi--alt"></div>
+                <div class="polaroid-caption">
+                  <span class="polaroid-title">School Project</span>
+                  <span class="polaroid-desc">Turning ideas into reality</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- workshop  -->
+        <div class="experience-block workshop-block">
+          <div class="subsection-header">
+            <h3>Workshops</h3>
+            <p>Training sessions that improved my practical skills and confidence.</p>
+          </div>
+          <div class="workshop-scroll">
+
+          <!-- Row 1: scrolls right-to-left -->
+          <div class="scroll-row scroll-row--rtl" aria-label="Workshops scrolling right to left">
+            <div class="scroll-track">
+              <!-- === Set A (5 cards) === -->
+              <div class="scroll-card" data-src="Picture/ai-academy.png" data-title="AI Solution Sprint">
+                <div class="scroll-card-image">
+                  <img src="Picture/ai-academy.png" alt="AI Solution Sprint" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">How to build Website</span>
+                    <span class="scroll-card-date">May 18 2026</span>
+                  </div>
+                  <h4 class="scroll-card-title">AI Solution Sprint</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/product-ower.png" data-title="Product Owner Workshop">
+                <div class="scroll-card-image">
+                  <img src="Picture/product-ower.png" alt="Product Owner Workshop" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Product Thinking</span>
+                    <span class="scroll-card-date">Nov 23 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">Product Owner Workshop</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/ai-workshop.png" data-title="Artificial Intelligence">
+                <div class="scroll-card-image">
+                  <img src="Picture/ai-workshop.png" alt="Artificial Intelligence" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Innovation</span>
+                    <span class="scroll-card-date">Apr 28 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">Artificial Intelligence</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/ui.png" data-title="UX/UI Designer Workshop">
+                <div class="scroll-card-image">
+                  <img src="Picture/ui.png" alt="UX/UI Designer Workshop" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Design</span>
+                    <span class="scroll-card-date">Jan 15 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">UX/UI Designer Workshop</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/Dev.png" data-title="DevSecOps Engineer">
+                <div class="scroll-card-image">
+                  <img src="Picture/Dev.png" alt="DevSecOps Engineer" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Engineering</span>
+                    <span class="scroll-card-date">Jan 20 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">DevSecOps Engineer</h4>
+                </div>
+              </div>
+              <!-- === Set A duplicated for seamless loop === -->
+              <div class="scroll-card" data-src="Picture/ai-academy.png" data-title="AI Solution Sprint">
+                <div class="scroll-card-image">
+                  <img src="Picture/ai-academy.png" alt="AI Solution Sprint" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">How to build Website</span>
+                    <span class="scroll-card-date">May 18 2026</span>
+                  </div>
+                  <h4 class="scroll-card-title">AI Solution Sprint</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/product-ower.png" data-title="Product Owner Workshop">
+                <div class="scroll-card-image">
+                  <img src="Picture/product-ower.png" alt="Product Owner Workshop" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Product Thinking</span>
+                    <span class="scroll-card-date">Nov 23 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">Product Owner Workshop</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/ai-workshop.png" data-title="Artificial Intelligence">
+                <div class="scroll-card-image">
+                  <img src="Picture/ai-workshop.png" alt="Artificial Intelligence" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Innovation</span>
+                    <span class="scroll-card-date">Apr 28 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">Artificial Intelligence</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/ui.png" data-title="UX/UI Designer Workshop">
+                <div class="scroll-card-image">
+                  <img src="Picture/ui.png" alt="UX/UI Designer Workshop" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Design</span>
+                    <span class="scroll-card-date">Jan 15 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">UX/UI Designer Workshop</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/Dev.png" data-title="DevSecOps Engineer">
+                <div class="scroll-card-image">
+                  <img src="Picture/Dev.png" alt="DevSecOps Engineer" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Engineering</span>
+                    <span class="scroll-card-date">Jan 20 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">DevSecOps Engineer</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2: scrolls left-to-right -->
+          <div class="scroll-row scroll-row--ltr" aria-label="Workshops scrolling left to right">
+            <div class="scroll-track">
+              <!-- === Set B (4 cards) === -->
+              <div class="scroll-card" data-src="https://media.licdn.com/dms/image/v2/D5622AQEWDPBwVfSu3A/feedshare-image-high-res/B56Z0YytwhKsAU-/0/1774237441677?e=1783555200&amp;v=beta&amp;t=gcBYoDkqiITtJ6xMkACJU1NmwTDaTDi78lDNd-olTrA" data-title="Our alumni generously shared their professional journeys, including hands-on experiences from the banking sector, where managing large and critical systems is part of their daily work.">
+                <div class="scroll-card-image">
+                  <img src="https://media.licdn.com/dms/image/v2/D5622AQGP7xZooZ-_9A/feedshare-image-high-res/B56Z0Yyo2yKsAU-/0/1774237421558?e=1783555200&amp;v=beta&amp;t=wqEingQ0wsMAU0wnX8CJLbk1AaZL3b895p13ec79QRQ" alt="Database Administrator" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Engineering</span>
+                    <span class="scroll-card-date">Mar 15 2026</span>
+                  </div>
+                  <h4 class="scroll-card-title">Database Administrator</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/QA.png" data-title="Software Quality Assurance">
+                <div class="scroll-card-image">
+                  <img src="Picture/QA.png" alt="Software Quality Assurance" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Quality</span>
+                    <span class="scroll-card-date">Jan 25 2026</span>
+                  </div>
+                  <h4 class="scroll-card-title">Software Quality Assurance</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="" data-title="Full-Stack Developer">
+                <div class="scroll-card-image">
+                  <img src="Picture/fullstack.png" alt="Full-Stack Developer" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Full Stack</span>
+                    <span class="scroll-card-date">Mar 29 2026</span>
+                  </div>
+                  <h4 class="scroll-card-title">Full-Stack Developer</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/network.png" data-title="Networking for Your Career">
+                <div class="scroll-card-image">
+                  <img src="Picture/network.png" alt="Networking for Your Career" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Career Growth</span>
+                    <span class="scroll-card-date">Dec 21 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">Networking for Your Career</h4>
+                </div>
+              </div>
+              <!-- === Set B duplicated for seamless loop === -->
+              <div class="scroll-card" data-src="https://media.licdn.com/dms/image/v2/D5622AQEWDPBwVfSu3A/feedshare-image-high-res/B56Z0YytwhKsAU-/0/1774237441677?e=1783555200&amp;v=beta&amp;t=gcBYoDkqiITtJ6xMkACJU1NmwTDaTDi78lDNd-olTrA" data-title="Our alumni generously shared their professional journeys, including hands-on experiences from the banking sector, where managing large and critical systems is part of their daily work.">
+                <div class="scroll-card-image">
+                  <img src="https://media.licdn.com/dms/image/v2/D5622AQGP7xZooZ-_9A/feedshare-image-high-res/B56Z0Yyo2yKsAU-/0/1774237421558?e=1783555200&amp;v=beta&amp;t=wqEingQ0wsMAU0wnX8CJLbk1AaZL3b895p13ec79QRQ" alt="Database Administrator" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Engineering</span>
+                    <span class="scroll-card-date">Mar 15 2026</span>
+                  </div>
+                  <h4 class="scroll-card-title">Database Administrator</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/QA.png" data-title="Software Quality Assurance">
+                <div class="scroll-card-image">
+                  <img src="Picture/QA.png" alt="Software Quality Assurance" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Quality</span>
+                    <span class="scroll-card-date">Jan 25 2026</span>
+                  </div>
+                  <h4 class="scroll-card-title">Software Quality Assurance</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/fullstack.png" data-title="Full-Stack Developer">
+                <div class="scroll-card-image">
+                  <img src="https://media.licdn.com/dms/image/v2/D5622AQFWZ1lxKeuG0w/feedshare-image-high-res/B56ZwcgRg5H0AY-/0/1770004749020?e=1783555200&amp;v=beta&amp;t=TSgniZqFkkl3smljUSc06FPUNjnt6kdQpMW2kMpppO0" alt="Full-Stack Developer" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Full Stack</span>
+                    <span class="scroll-card-date">Mar 29 2026</span>
+                  </div>
+                  <h4 class="scroll-card-title">Full-Stack Developer</h4>
+                </div>
+              </div>
+              <div class="scroll-card" data-src="Picture/network.png" data-title="Networking for Your Career">
+                <div class="scroll-card-image">
+                  <img src="Picture/network.png" alt="Networking for Your Career" loading="lazy" />
+                </div>
+                <div class="scroll-card-body">
+                  <div class="scroll-card-meta">
+                    <span class="scroll-card-tag">Career Growth</span>
+                    <span class="scroll-card-date">Dec 21 2025</span>
+                  </div>
+                  <h4 class="scroll-card-title">Networking for Your Career</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        </div>
+
+
+        <!-- company visited -->
+        <div class="experience-block company-block">
+          <div class="subsection-header">
+            <h3>Companies Visited</h3>
+            <p>Companies I visited as part of my studies at Passerelles Numériques Cambodia.</p>
+          </div>
+          <div class="company-grid">
+            <article class="company-item">
+              <a class="company-image-link" href="#" data-src="./Picture/delightech.png" data-title="This visited can me me gained insights into the company’s technical work, discovered different roles within the team, and learned how technology is applied in real business contexts. This experience helped strengthen their understanding of the IT industry and future career opportunities.🌱">
+                <img src="./Picture/delightech.png" alt="Dilightech" />
+                <div class="company-overlay">
+                  <span class="company-name">Delightech</span>
+                  <span class="company-zoom"><i class="fas fa-search"></i></span>
+                </div>
+              </a>
+            </article>
+            <article class="company-item">
+              <a class="company-image-link" href="#" data-src="https://portfolio-brown-two-32.vercel.app/img/chipmong.jpg" data-title="Chip Mong Industries">
+                <img src="https://portfolio-brown-two-32.vercel.app/img/chipmong.jpg" alt="Chip Mong Industries" />
+                <div class="company-overlay">
+                  <span class="company-name">Chip Mong Industries</span>
+                  <span class="company-zoom"><i class="fas fa-search"></i></span>
+                </div>
+              </a>
+            </article>
+            <article class="company-item">
+              <a class="company-image-link" href="#" data-src="https://portfolio-brown-two-32.vercel.app/img/Campu%20Banks.jpg" data-title="This visit opened their eyes to how IT shapes the financial world and gave them a clearer picture of how their classroom lessons apply in a fast-moving industry. It was an inspiring day of learning, discovery, and motivation toward future careers in tech and finance! 🚀🌟">
+                <img src="https://portfolio-brown-two-32.vercel.app/img/Campu%20Banks.jpg" alt="Campu Bank" />
+                <div class="company-overlay">
+                  <span class="company-name">Campu Bank</span>
+                  <span class="company-zoom"><i class="fas fa-search"></i></span>
+                </div>
+              </a>
+            </article>
+            <article class="company-item">
+              <a class="company-image-link" href="#" data-src="https://portfolio-brown-two-32.vercel.app/img/Dai-ichi%20Life.jpg" data-title="Dai-ichi Life">
+                <img src="https://portfolio-brown-two-32.vercel.app/img/Dai-ichi%20Life.jpg" alt="Dai-ichi Life" />
+                <div class="company-overlay">
+                  <span class="company-name">Dai-ichi Life</span>
+                  <span class="company-zoom"><i class="fas fa-search"></i></span>
+                </div>
+              </a>
+            </article>
+            <article class="company-item">
+              <a class="company-image-link" href="#" data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiOzGy6gLZxBGGvsOWGG8OqvMbG-Ygd8hm8duA8IcNh7pmA2KfYQKhRdY&s=10" data-title="Sourceamax">
+                <img src="https://portfolio-brown-two-32.vercel.app/img/sours.jpg" alt="Sourceamax" />
+                <div class="company-overlay">
+                  <span class="company-name">Sourceamax</span>
+                  <span class="company-zoom"><i class="fas fa-search"></i></span>
+                </div>
+              </a>
+            </article>
+            <article class="company-item">
+              <a class="company-image-link" href="#" data-src="https://portfolio-brown-two-32.vercel.app/img/first%20cambodia.jpg" data-title="First Cambodia">
+                <img src="https://portfolio-brown-two-32.vercel.app/img/first%20cambodia.jpg" alt="First Cambodia" />
+                <div class="company-overlay">
+                  <span class="company-name">First Cambodia</span>
+                  <span class="company-zoom"><i class="fas fa-search"></i></span>
+                </div>
+              </a>
+            </article>
+            <article class="company-item">
+              <a class="company-image-link" href="#" data-src="Picture/IDITI.png" data-title=" ADITI - Asia Digital Technology Innovation">
+                <img src="Picture/IDITI.png" alt="ADITI" />
+                <div class="company-overlay">
+                  <span class="company-name">ADITI</span>
+                  <span class="company-zoom"><i class="fas fa-search"></i></span>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- interest  -->
+      <div class="interest-card">
+        <h3>Interests</h3>
+        <p>Researching, code tutorials, testing something new, volunteering, joining workshops.</p>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="section contact-section">
+      <div class="section-header">
+        <span>Contact</span>
+        <h2>Let’s connect and build something useful together.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Contact me</h3>
+          <div class="contact-links">
+            <a href="mailto:ranit.ren@student.passerellesnumeriques.org" class="icon-link"><i class="fas fa-envelope"></i> Email</a>
+            <a href="https://www.linkedin.com/in/ren-ranit-952b2a39a/?skipRedirect=true" target="_blank" rel="noreferrer" class="icon-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <!-- <a href="https://github.com/Ranit170805" target="_blank" rel="noreferrer" class="icon-link"><i class="fab fa-github"></i> GitHub</a> -->
+            <a href="#" class="icon-link"><i class="fab fa-telegram"></i> Telegram</a>
+            <a href="#" class="icon-link"><i class="fab fa-facebook"></i> Facebook</a>
+          </div>
+          <h3>Send me a message</h3>
+          <form>
+            <label>Your Name</label>
+            <input type="text" placeholder="Your name" />
+            <label>Your Email</label>
+            <input type="email" placeholder="you@email.com" />
+            <label>Your Message</label>
+            <textarea rows="5" placeholder="Type something..."></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80" alt="Contact illustration" />
+          <div class="contact-details">
+            <p><i class="fas fa-phone"></i> 088 299 0367</p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:ranit.ren@student.passerellesnumeriques.org">ranit.ren@student.passerellesnumeriques.org</a></p>
+            <p><i class="fas fa-map-marker-alt"></i> Street 371, Borey Sorla, Teuk Thla, Sen Sok, Phnom Penh</p>
+            <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/ren-ranit-952b2a39a/?skipRedirect=true" target="_blank" rel="noreferrer">Ren Ranit</a></p>
+            <p><i class="fab fa-github"></i> <a href="https://github.com/Ranit170805" target="_blank" rel="noreferrer">Ranit170805</a></p>
+            <p><i class="fab fa-facebook"></i> Girl Nitt</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>REN Ranit</strong>
+        <p>Web and mobile developer building responsive websites and easy-to-use apps.</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="https://www.facebook.com/" target="_blank" rel="noreferrer"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a class="footer-link" href="https://t.me/" target="_blank" rel="noreferrer"><i class="fab fa-telegram-plane"></i> Telegram</a>
+        <a class="footer-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+      </div>
+      <p class="footer-copy">© 2026 REN Ranit. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="imageModal" class="image-modal" aria-hidden="true">
+    <div class="image-modal-backdrop"></div>
+    <div class="image-modal-content" role="dialog" aria-modal="true">
+      <button class="image-modal-close" aria-label="Close image preview">×</button>
+      <img id="modalImage" src="" alt="Preview" />
+      <p id="modalCaption"></p>
+    </div>
+  </div>
+
+  <!-- Polaroid Detail Modal -->
+  <div id="polaroidModal" class="polaroid-modal" aria-hidden="true">
+    <div class="polaroid-modal-backdrop"></div>
+    <div class="polaroid-modal-content" role="dialog" aria-modal="true">
+      <button class="polaroid-modal-close" aria-label="Close">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="polaroid-modal-grid">
+        <div class="polaroid-modal-image">
+          <img id="polaroidModalImage" src="" alt="" />
+        </div>
+        <div class="polaroid-modal-info">
+          <h3 id="polaroidModalTitle"></h3>
+          <span class="polaroid-modal-date" id="polaroidModalDate"></span>
+          <p id="polaroidModalDesc"></p>
+          <div class="polaroid-modal-details">
+            <div class="polaroid-modal-block">
+              <h4><i class="fas fa-star"></i> Skills Gained</h4>
+              <p id="polaroidModalSkills"></p>
+            </div>
+            <div class="polaroid-modal-block">
+              <h4><i class="fas fa-trophy"></i> Achievements</h4>
+              <p id="polaroidModalAchievements"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
